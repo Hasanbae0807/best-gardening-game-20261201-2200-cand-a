@@ -1,8 +1,8 @@
 # KEBUN SENJA: Warisan Nenek Sari
 
-[![make.fun](https://img.shields.io/badge/make.fun-best--gardening--game--20261201--2200-gold)](https://make.fun/c/best-gardening-game-20261201-2200)
-[![make.fun](https://img.shields.io/badge/make.fun-best--gardening--game--20261201--2200-orange)](https://make.fun/c/best-gardening-game-20261201-2200)
-[![make.fun](https://img.shields.io/badge/make.fun-best--gardening--game--20261201--2200-blue)](https://make.fun/c/best-gardening-game-20261201-2200)
+[![make.fun · best-gardening-game-20261201-2200](https://make.fun/badge/best-gardening-game-20261201-2200.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
+[![rank](https://make.fun/badge/best-gardening-game-20261201-2200/Hasanbae0807/best-gardening-game-20261201-2200-cand-a/rank.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
+[![reward](https://make.fun/badge/best-gardening-game-20261201-2200/Hasanbae0807/best-gardening-game-20261201-2200-cand-a/reward.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
 
 Game berkebun 2D untuk lomba make.fun **"Make the best gardening game"
 (best-gardening-game-20261201-2200)**. Rani (21) mewarisi kebun Nenek Sari di
